@@ -1,0 +1,9 @@
+import type{FastifyInstance}from'fastify';import type{Database}from'better-sqlite3';
+import{withSessionAccess}from'../access/policy.js';import{executeSessionCommand}from'../access/sessions.js';import{CommandError}from'../platform/commands.js';import type{DiagnosticSink}from'../platform/logging.js';import{cashCommands,readCashCurrent,readCashHistory}from'./period.js';
+import{cashDayCalendar}from'./day-summary.js';
+export function installCash(api:FastifyInstance,db:Database,locationId:string,diagnosticSink?:DiagnosticSink,timeZone?:string):void{
+ const calendar=timeZone===undefined?undefined:cashDayCalendar(timeZone);
+ api.get<{Querystring:Record<string,unknown>}>('/cash/current',request=>withSessionAccess(db,request.session.sessionId,locationId,ctx=>{if(Object.keys(request.query).length)throw new CommandError('VALIDATION_ERROR');return readCashCurrent(db,ctx,calendar);}));
+ api.get<{Querystring:Record<string,unknown>}>('/cash/history',request=>withSessionAccess(db,request.session.sessionId,locationId,ctx=>{if(Object.keys(request.query).some(k=>k!=='after'))throw new CommandError('VALIDATION_ERROR');const after=request.query['after']??'0';if(typeof after!=='string'||!/^(0|[1-9][0-9]{0,15})$/.test(after))throw new CommandError('VALIDATION_ERROR');return readCashHistory(db,ctx,Number(after));}));
+ api.post('/cash/commands',(request,reply)=>{const type=request.body!==null&&typeof request.body==='object'&&'type'in request.body?request.body.type:undefined;if(typeof type!=='string'||!Object.hasOwn(cashCommands,type))throw new CommandError('VALIDATION_ERROR');const result=executeSessionCommand(db,request.session.sessionId,locationId,request.body,cashCommands[type]!,{correlationId:request.id,...(diagnosticSink?{diagnosticSink}:{})});return reply.code(result.outcome==='version_conflict'?409:200).send(result);});
+}

@@ -1,0 +1,20 @@
+.lot-prices-page { display: grid; gap: var(--section-space); min-width: 0; max-width: 960px; overflow-wrap: anywhere; }
+.lot-prices-page h2, .lot-prices-page h3, .lot-prices-page h4 { margin: 0 0 8px; font-size: var(--text-value); font-weight: 500; }
+.lot-prices-page h2 { font-size: var(--text-title); }
+.lot-price-search, .lot-price-edit { display: grid; gap: 8px; min-width: 0; }
+.lot-price-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: start; min-width: 0; }
+.lot-price-actions > input { flex: 1 1 240px; }
+.lot-price-selected, .lot-price-values, .lot-price-edit, .lot-price-review, .lot-price-history { border-top: 1px solid var(--line); padding-top: 16px; min-width: 0; }
+.lot-prices-page dl { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 2fr); gap: 8px 16px; margin: 8px 0 16px; }
+.lot-prices-page dd { margin: 0; font-variant-numeric: tabular-nums; }
+.lot-prices-page dt, .lot-price-selected > p, .lot-price-history li > span { color: var(--ink-secondary); }
+.lot-price-history ol { padding-left: 20px; }
+.lot-price-history li { margin-bottom: 16px; }
+.lot-price-history li > span { display: block; font-size: var(--text-body); }
+.lot-prices-page summary { cursor: pointer; padding-block: 12px; }
+.lot-prices-page [aria-disabled='true'] { opacity: .6; }
+@media (max-width: 767px) {
+  .lot-price-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .lot-prices-page dl { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .lot-prices-page dd { margin-bottom: 8px; }
+}

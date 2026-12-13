@@ -1,0 +1,12 @@
+.today-work { display: grid; gap: 20px; min-width: 0; align-content: start; }
+.today-work section { display: grid; gap: 12px; min-width: 0; }
+.today-work h2, .today-work p { margin: 0; }
+.today-work ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.today-work li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 16px; padding: 12px; background: var(--paper-muted); border: 1px solid var(--line); border-radius: 12px; }
+.today-work .today-offer { display: grid; gap: 4px; min-width: 0; flex: 1 1 200px; overflow-wrap: anywhere; }
+.today-work .today-meta { color: var(--ink-secondary); }
+.today-work .today-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.today-work .today-form { display: grid; gap: 12px; }
+.today-work label { display: block; margin-bottom: 4px; }
+.today-work .today-photo { max-width: min(100%, 240px); max-height: 220px; object-fit: contain; border-radius: 8px; }

@@ -1,0 +1,31 @@
+.customer-profile { max-width: 760px; min-width: 0; overflow-wrap: anywhere; }
+.customer-profile h2 { margin: 0 0 20px; }
+.customer-profile h3 { font-size: var(--text-value); font-weight: 500; margin: 0 0 12px; }
+.customer-profile form { display: grid; gap: 20px; }
+.customer-profile-names { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.customer-profile-field { display: grid; gap: 8px; min-width: 0; align-content: start; }
+.customer-profile-field label { font-weight: 500; }
+.customer-profile-field input, .customer-profile-field textarea { width: 100%; min-width: 0; }
+.customer-profile-field textarea { resize: vertical; min-height: 96px; }
+.customer-profile-field input[aria-invalid='true'], .customer-profile-field textarea[aria-invalid='true'] { border-color: var(--danger); }
+.customer-profile-error { color: var(--danger); }
+.customer-profile-phones { margin: 0; padding: 20px 0; border: 0; border-block: 1px solid var(--line); display: grid; gap: 12px; min-width: 0; }
+.customer-profile-phones legend { padding: 0; font-weight: 500; }
+.customer-profile-phones > .cm-button { justify-self: start; }
+.customer-profile-phone { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start; }
+.customer-profile-phone > .cm-button { margin-top: 32px; }
+.customer-profile-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.customer-profile form .customer-profile-actions { margin-top: 0; }
+.customer-profile-summary { padding: 20px 0; margin-bottom: 20px; border-block: 1px solid var(--line); }
+.customer-profile-summary dl { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 12px 20px; margin: 0; }
+.customer-profile-summary dt { color: var(--ink-secondary); }
+.customer-profile-summary dd { margin: 0; min-width: 0; }
+.customer-profile-summary ul { margin: 0; padding: 0; list-style: none; }
+.customer-profile-note { white-space: pre-wrap; }
+@media (max-width: 767px) {
+  .customer-profile-names, .customer-profile-phone, .customer-profile-summary dl { grid-template-columns: minmax(0, 1fr); }
+  .customer-profile-phone > .cm-button { margin-top: 0; justify-self: start; }
+  .customer-profile-actions > .cm-button { width: 100%; }
+  .customer-profile-summary dl { gap: 4px; }
+  .customer-profile-summary dd { margin-bottom: 12px; }
+}

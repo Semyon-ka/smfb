@@ -1,0 +1,7 @@
+.customer-page-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: calc(3 * var(--space)); margin-bottom: var(--section-space); }
+.customer-page-heading h2 { margin: 0; }
+.customer-page-actions { display: flex; flex-wrap: wrap; gap: calc(3 * var(--space)); margin-top: calc(3 * var(--space)); }
+@media (max-width: 600px) {
+  .customer-page-heading { align-items: stretch; }
+  .customer-page-heading h2, .customer-page-heading > .cm-button, .customer-page-actions > .cm-button { width: 100%; }
+}

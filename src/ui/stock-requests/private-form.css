@@ -1,0 +1,23 @@
+.stock-hold-form { display: grid; gap: 16px; max-width: 960px; min-width: 0; background: var(--paper); overflow-wrap: anywhere; }
+.stock-hold-form h2 { margin: 0; font-size: 20px; line-height: 28px; font-weight: 500; }
+.stock-hold-form p { margin: 0; }
+.stock-hold-name { font-size: var(--text-value); font-weight: 500; }
+.stock-hold-form form, .stock-hold-base { display: grid; gap: 12px; min-width: 0; }
+.stock-hold-form label { display: block; font-size: var(--text-body); line-height: 24px; margin-bottom: 4px; }
+.stock-hold-form input, .stock-hold-form textarea { background: var(--paper); }
+.stock-hold-form input:not(:disabled):hover, .stock-hold-form textarea:not(:disabled):hover { border-color: var(--smfb-input-hover); }
+.stock-hold-form input:disabled, .stock-hold-form textarea:read-only { background: var(--paper-muted); }
+.stock-hold-form [aria-invalid='true'] { border-color: var(--danger); }
+.stock-hold-form [role='alert'] { color: var(--danger); }
+.stock-hold-form .cm-button { justify-self: start; max-width: 100%; }
+.stock-hold-form .cm-button[aria-disabled='true'] { cursor: progress; }
+.stock-hold-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; }
+.stock-hold-facts dt { color: var(--ink-secondary); font-size: var(--text-body); }
+.stock-hold-facts dd { margin: 4px 0 0; font-size: var(--text-value); font-weight: 500; font-variant-numeric: tabular-nums; }
+.stock-hold-proposal { padding-block: 12px; border-block: 1px solid var(--line); }
+.stock-hold-note { white-space: pre-wrap; }
+.stock-hold-receipt:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+@media (max-width: 767px) {
+  .stock-hold-facts { grid-template-columns: minmax(0, 1fr); }
+  .stock-hold-form .cm-button { width: 100%; justify-self: stretch; }
+}

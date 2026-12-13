@@ -1,0 +1,26 @@
+.receipt-progress-page{display:grid;gap:var(--section-space);min-width:0;max-width:1000px;color:var(--ink)}
+.receipt-progress-page h2,.receipt-progress-page h3,.receipt-progress-page h4,.receipt-progress-page h5,.receipt-progress-page p{margin:0;overflow-wrap:anywhere}
+.receipt-progress-page h3{font-size:18px;line-height:1.4}.receipt-progress-page h4{font-size:16px;line-height:1.5}.receipt-progress-page h5{font-size:14px}
+.receipt-progress-page section,.receipt-progress-page form,.receipt-progress-detail,.receipt-progress-editor{display:grid;gap:16px;min-width:0}
+.receipt-progress-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;min-width:0}
+.receipt-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.receipt-progress-field{display:grid;gap:8px;min-width:0}.receipt-progress-field label{font-size:var(--text-body);color:var(--ink-secondary)}
+.receipt-progress-field input{box-sizing:border-box;width:100%;min-width:0;min-height:var(--control-height);border:1px solid var(--field-border);border-radius:var(--control-radius);padding:11px 12px;background:var(--paper);color:var(--ink);font:inherit;font-size:var(--text-value)}
+.receipt-progress-field input[aria-invalid=true]{border-color:var(--danger)}.receipt-progress-error{color:var(--danger);font-size:var(--text-body)}
+.receipt-progress-field input:disabled{background:var(--paper-muted);color:var(--ink-secondary)}
+.receipt-progress-list,.receipt-progress-lines,.receipt-progress-history{list-style:none;margin:0;padding:0;display:grid;gap:0;min-width:0}
+.receipt-progress-list>li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);min-width:0}
+.receipt-progress-list>li>div{min-width:0;display:grid;gap:4px}.receipt-progress-list p,.receipt-progress-pending{color:var(--ink-secondary)}
+.receipt-progress-lines>li,.receipt-progress-history>li{display:grid;gap:12px;padding:20px 0;border-bottom:1px solid var(--line);min-width:0}
+.receipt-progress-history>li>div{min-width:0;overflow-wrap:anywhere}
+.receipt-progress-catalog{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.receipt-progress-review-line{display:grid;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.receipt-progress-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin:0;min-width:0}
+.receipt-progress-facts>div{min-width:0}.receipt-progress-page dt{color:var(--ink-secondary);font-size:var(--text-body)}
+.receipt-progress-page dd{margin:4px 0 0;overflow-wrap:anywhere;min-width:0}.receipt-progress-page details>dl{display:grid;gap:6px;margin:12px 0}
+.receipt-progress-page summary{cursor:pointer;min-height:48px;box-sizing:border-box;padding:12px 0;overflow-wrap:anywhere}
+.receipt-progress-correction{border-left:3px solid var(--action);padding-left:12px;display:grid;gap:6px}
+.receipt-progress-page .g-checkbox{min-height:48px;min-width:0;white-space:normal;--g-color-base-brand:var(--action);--g-color-base-brand-hover:var(--action);--g-color-line-generic-accent:var(--field-border);--g-color-line-generic-accent-hover:var(--ink-secondary)}
+.receipt-progress-page .g-checkbox__control{min-height:0}.receipt-progress-page .g-control-label__text{white-space:normal;overflow-wrap:anywhere;min-width:0}
+.receipt-progress-page :is(h2,h3,p)[tabindex="-1"]:focus-visible{outline:2px solid var(--focus);outline-offset:4px;border-radius:2px}
+@media(max-width:767px){.receipt-progress-grid,.receipt-progress-facts,.receipt-progress-catalog{grid-template-columns:minmax(0,1fr)}.receipt-progress-list>li{align-items:stretch;flex-direction:column}.receipt-progress-actions{align-items:stretch}.receipt-progress-actions>.g-button{max-width:100%;height:auto;min-height:48px}.receipt-progress-actions .g-button__text{white-space:normal;text-align:left}.receipt-progress-page .g-select{max-width:100%}}

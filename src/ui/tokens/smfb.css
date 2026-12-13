@@ -1,0 +1,133 @@
+/* SMFB from OpenDesign; original CRM shell geometry. Product behavior stays in existing controllers. */
+:root {
+  --control-height: 48px;
+  --smfb-input-border: oklch(0.59 0.0099 248.01);
+  --smfb-input-hover: oklch(0.5321 0.0099 248.01);
+  --smfb-accent: oklch(0.47 0.0832 179.36);
+  --smfb-link: oklch(0.46 0.0959 236.44);
+  --smfb-danger: oklch(0.48 0.15 24.25);
+  --action: var(--smfb-accent);
+  --blue: var(--smfb-link);
+  --focus: var(--smfb-link);
+  --danger: var(--smfb-danger);
+  --field-border: var(--smfb-input-border);
+}
+[hidden] { display: none !important; }
+.cm-workplace {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  grid-template-rows: minmax(58px, auto) auto minmax(0, 1fr);
+  gap: 1px;
+  height: 100dvh;
+  padding: 12px;
+}
+.cm-workplace > .workspace { display: contents; }
+.cm-workplace > .app-header {
+  grid-column: 2; grid-row: 1;
+  padding: 4px 20px;
+  gap: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 0 var(--panel-radius) 0 0;
+}
+.cm-workplace .app-header .brand, .cm-workplace .environment { display: none; }
+.workspace-stamp { display: grid; min-width: 0; flex: 1 1 20rem; overflow-wrap: anywhere; }
+.workspace-stamp strong { font-size: 16px; font-weight: 500; }
+.workspace-stamp span { font-size: 12px; color: var(--ink-secondary); }
+.cm-workplace .identity { font-size: 13px; }
+.cm-workplace .identity > .cm-button { --g-button-font-size: 14px; padding-inline: 12px; }
+.cm-workplace > .notice { grid-column: 2; grid-row: 2; padding: 12px 20px; }
+.cm-workplace .navigation {
+  grid-column: 1; grid-row: 1 / 4;
+  display: flex; flex-direction: column; align-items: center;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius) 0 0 var(--panel-radius);
+}
+.navigation-brand { display: none; }
+.cm-workplace .navigation-brand {
+  display: grid; place-items: center; flex: none; width: 100%; min-height: 58px;
+  color: var(--blue); font-size: 18px; font-weight: 600;
+  border-bottom: 1px solid var(--line);
+}
+.cm-workplace .navigation > nav { display: flex; flex-direction: column; gap: 8px; padding: 12px 10px; width: 100%; }
+.cm-workplace .navigation-label, .cm-workplace .navigation-toggle { display: none; }
+.cm-workplace .navigation-link.cm-button {
+  width: 48px; min-width: 48px; min-height: 48px; padding: 12px;
+  --g-button-focus-outline-offset: -3px;
+}
+.cm-workplace .navigation-link .g-button__text { display: flex; justify-content: center; gap: 0; }
+.cm-workplace .navigation-title {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.cm-workplace .navigation-link.cm-button[aria-current='page'] {
+  --g-button-text-color: var(--ink); --g-button-text-color-hover: var(--ink);
+}
+.cm-workplace .navigation-link.cm-button[aria-current='page']::before { box-shadow: none; }
+.cm-workplace .work-surface {
+  grid-column: 2; grid-row: 3;
+  min-height: 0; min-width: 0; overflow: auto;
+  padding: 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0 0 var(--panel-radius) 0;
+}
+.cm-workplace .section-header { align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.cm-workplace .section-header h1 { font-size: 24px; line-height: 32px; }
+.cm-workplace .context-state { color: var(--ink-secondary); font-size: 12px; }
+.cm-workplace .settings-workflow, .cm-workplace .settings-page, .cm-workplace .settings-form { max-width: none; }
+.cm-workplace .settings-page, .cm-workplace .settings-form {
+  padding: 0; border: 0; border-radius: 0; background: var(--paper);
+}
+.cm-workplace .settings-workflow { gap: 16px; }
+.settings-sections { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0 0 20px; border-bottom: 1px solid var(--line); }
+.settings-sections .cm-button {
+  --g-button-background-color: transparent;
+  --g-button-background-color-hover: var(--paper-muted);
+  --g-button-border-width: 0;
+  --g-button-border-radius: 0;
+  --g-button-font-size: 14px;
+  --g-button-focus-outline-offset: -3px;
+  height: 48px;
+  min-height: 48px;
+  padding: 11px 0;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+}
+.settings-sections .cm-button[aria-current='page'] {
+  --g-button-text-color: var(--blue); --g-button-text-color-hover: var(--blue);
+  border-bottom-color: var(--blue);
+}
+.settings-section-errors { color: var(--danger); }
+.settings-form-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.settings-form .settings-section { padding-top: 16px; }
+.settings-field label { font-size: 14px; line-height: 24px; }
+.settings-form input, .settings-form .cm-select .g-select-control {
+  background: var(--paper);
+}
+.settings-form input { min-height: 48px; height: 48px; line-height: 24px; padding: 11px 14px; }
+.settings-form input:not(:disabled):not([aria-invalid='true']):hover { border-color: var(--smfb-input-hover); }
+.settings-form input:disabled { background: var(--paper-muted); }
+.settings-form .settings-form-row {
+  padding: 16px 0; margin: 16px 0;
+  background: var(--paper); border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
+}
+.settings-form .settings-form-row legend { padding: 0; }
+.settings-form .settings-form-actions { margin-top: 16px; }
+.settings-version h2 { font-size: 14px; }
+.settings-version .settings-help { font-size: 12px; }
+.settings-form-errors { background: oklch(0.9497 0.0174 17.46); }
+.cm-workplace .settings-exceptions { padding: 12px 16px; background: var(--paper-muted); border-left: 1px solid var(--line); }
+.cm-workplace .workspace-footer { padding-top: 16px; border-top: 1px solid var(--line); }
+@media (max-width: 767px) {
+  .cm-workplace > .app-header { padding-inline: 12px; }
+  .cm-workplace .workspace-stamp { flex-basis: 100%; }
+  .cm-workplace .identity { width: 100%; margin-left: 0; justify-content: space-between; gap: 8px; }
+  .cm-workplace .identity > span { max-width: 16ch; }
+  .cm-workplace .work-surface { padding: 20px 12px; }
+  .cm-workplace .section-header { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cm-workplace .section-header h1 { font-size: 22px; line-height: 30px; }
+  .settings-sections { gap: 0 16px; }
+  .settings-sections .cm-button { max-width: 100%; text-align: left; }
+  .cm-workplace .settings-form-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+}

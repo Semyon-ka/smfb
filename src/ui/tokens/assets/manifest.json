@@ -1,0 +1,115 @@
+{
+  "onest": {
+    "version": "2.001",
+    "commit": "4c1db3aec83c67dd223dd82a68c039cab30917a9",
+    "repository": "https://github.com/google/fonts",
+    "upstream": "https://github.com/simpals/onest",
+    "license": "SIL-OFL-1.1",
+    "note": "One unmodified variable TTF (100-900, Cyrillic and Latin); no conversion, subset generation or package runtime."
+  },
+  "tabler": {
+    "version": "3.44.0",
+    "commit": "6d128ed935d4546607b1e4d5d08c8b27bdbe7758",
+    "repository": "https://github.com/tabler/tabler-icons",
+    "license": "MIT",
+    "note": "Nine unmodified outline SVGs for the existing seven navigation entries, menu and sign-out; names do not change route permissions."
+  },
+  "files": [
+    {
+      "family": "onest",
+      "file": "onest-variable.ttf",
+      "url": "/app/assets/onest-variable.ttf",
+      "content_type": "font/ttf",
+      "sha256": "966c5c29b4755da84b6854d5c21dd4eaa2420225d0e9874de602de176d4a9f31",
+      "source": "https://raw.githubusercontent.com/google/fonts/4c1db3aec83c67dd223dd82a68c039cab30917a9/ofl/onest/Onest%5Bwght%5D.ttf"
+    },
+    {
+      "family": "onest",
+      "file": "OFL-Onest.txt",
+      "url": "/app/assets/OFL-Onest.txt",
+      "content_type": "text/plain",
+      "sha256": "071195d8806e226faeee60259c28ca67b458227af5195a73f5cfcab06e3003bc",
+      "source": "https://raw.githubusercontent.com/google/fonts/4c1db3aec83c67dd223dd82a68c039cab30917a9/ofl/onest/OFL.txt"
+    },
+    {
+      "family": "tabler",
+      "file": "LICENSE-Tabler.txt",
+      "url": "/app/assets/LICENSE-Tabler.txt",
+      "content_type": "text/plain",
+      "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/LICENSE"
+    },
+    {
+      "family": "tabler",
+      "file": "clipboard-list.svg",
+      "url": "/app/assets/clipboard-list.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "4765c8c3db5d5c57c673eae9f49b33b469de107fca43f40f8bfce6ba0e4edd00",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/clipboard-list.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "messages.svg",
+      "url": "/app/assets/messages.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "950a6f078776c767cf6094f194fa53bc576bcb207c0a817a7a77b3353c20cdee",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/messages.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "flower.svg",
+      "url": "/app/assets/flower.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "0b998b8b949ad720ae1b1f3226c19c42345c13dbb260a0e4608bb4bb98603334",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/flower.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "box.svg",
+      "url": "/app/assets/box.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "ec56a42b85321b6844629a169605adedb0a8929babe86a06e6b96609603a2705",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/box.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "cash.svg",
+      "url": "/app/assets/cash.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "c07d07c4e372ee1c1377078cf40844a6e66d6acc5f7b234b2c11b151049935ac",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/cash.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "users.svg",
+      "url": "/app/assets/users.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "ee1ec96e17087cbcb5663d84d2e5e1e46d56356c19d88bc42f8100154c1e298f",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/users.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "settings.svg",
+      "url": "/app/assets/settings.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "d71136dfd83ad19efe1777d01768a5d23d7b295de5dde3b1fccc50806809a423",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/settings.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "menu-2.svg",
+      "url": "/app/assets/menu-2.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "a0080a4db00a4168cfea54a74724e4147cbd9d003f65e70fa367ae797b9cfed8",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/menu-2.svg"
+    },
+    {
+      "family": "tabler",
+      "file": "logout.svg",
+      "url": "/app/assets/logout.svg",
+      "content_type": "image/svg+xml",
+      "sha256": "ea39f77520a6ba7e1959950151b10f328355a7b9614ade94c3dc538f3a0c435c",
+      "source": "https://raw.githubusercontent.com/tabler/tabler-icons/6d128ed935d4546607b1e4d5d08c8b27bdbe7758/icons/outline/logout.svg"
+    }
+  ]
+}

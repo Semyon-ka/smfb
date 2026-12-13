@@ -1,0 +1,15 @@
+.settings-form .staff-assignment-confirm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+}
+
+.settings-form .staff-assignment-confirm input {
+  width: 20px;
+  min-height: 20px;
+  height: 20px;
+  padding: 0;
+  margin: 0;
+  flex: none;
+}

@@ -1,0 +1,6 @@
+.receipt-progress-list--incoming > li > div {
+  overflow-wrap: anywhere;
+}
+.receipt-progress-list--incoming > li > .cm-button {
+  flex-shrink: 0;
+}

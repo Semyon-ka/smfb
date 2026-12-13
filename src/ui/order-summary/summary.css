@@ -1,0 +1,13 @@
+.order-summary { min-width: 0; }
+.order-summary h3 { margin: 0 0 16px; font-size: var(--text-value); font-weight: 500; }
+.order-summary-facts { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 2fr); gap: 8px 20px; margin: 0 0 20px; font-size: var(--text-body); }
+.order-summary-facts dt { color: var(--ink-secondary); }
+.order-summary-facts dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; font-variant-numeric: tabular-nums; }
+.order-summary-total { font-size: var(--text-value); font-weight: 500; }
+.order-summary-items { display: grid; gap: 16px; padding-left: 24px; }
+.order-summary-items li { padding-left: 4px; overflow-wrap: anywhere; }
+.order-summary-items span { display: block; white-space: pre-wrap; font-size: var(--text-body); }
+@media (max-width: 600px) {
+ .order-summary-facts { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+ .order-summary-facts dd { margin-bottom: 12px; }
+}

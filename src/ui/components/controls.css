@@ -1,0 +1,149 @@
+@import '@gravity-ui/uikit/styles/styles.css';
+
+/* Pinned Gravity behavior, SMFB tokens. No fonts.css, external font or second theme. */
+.g-root.g-root_theme_light {
+  --g-font-family-sans: 'Onest', 'Segoe UI', sans-serif;
+  --g-text-body-font-family: var(--g-font-family-sans);
+  --g-text-body-font-weight: 400;
+  --g-text-body-1-font-size: var(--text-body);
+  --g-text-body-2-font-size: var(--text-value);
+  --g-text-body-2-line-height: 24px;
+  --g-color-base-background: var(--canvas);
+  --g-color-base-float: var(--paper);
+  --g-color-base-brand: var(--action);
+  --g-color-text-primary: var(--ink);
+  --g-color-text-secondary: var(--ink-secondary);
+  --g-color-text-hint: var(--ink-secondary);
+  --g-color-text-danger: var(--danger);
+  --g-color-line-danger: var(--danger);
+  --g-color-line-focus: var(--focus);
+  --g-color-line-generic: var(--field-border);
+  --g-color-line-generic-hover: var(--ink-secondary);
+  --g-color-line-generic-active: var(--focus);
+  --g-color-base-simple-hover: var(--paper-selected);
+  --g-color-base-selection: var(--blue-soft);
+  --g-color-base-selection-hover: var(--blue-soft);
+  --g-color-base-generic-accent-disabled: var(--paper-muted);
+  --g-border-radius-xl: var(--control-radius);
+  --g-select-focus-outline-color: var(--focus);
+  font-family: var(--g-font-family-sans);
+  /* ThemeProvider adds g-root to body; preserve the shell's inherited text rhythm. */
+  font-size: var(--text-value);
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--canvas);
+}
+.cm-button.g-button {
+  --g-button-height: var(--control-height);
+  --g-button-font-size: var(--text-value);
+  --g-button-border-radius: var(--control-radius);
+  --g-button-background-color: var(--action);
+  --g-button-background-color-hover: var(--action);
+  --g-button-text-color: var(--paper);
+  --g-button-text-color-hover: var(--paper);
+  --g-button-focus-outline-color: var(--focus);
+  --g-button-focus-outline-width: 3px;
+  --g-button-focus-outline-offset: 3px;
+  height: auto;
+  min-height: var(--control-height);
+  line-height: 24px;
+  padding: 12px 16px;
+  font-family: inherit;
+  font-weight: 500;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  align-items: center;
+  isolation: isolate;
+  transform: none;
+}
+.cm-button.g-button .g-button__text { white-space: normal; overflow: visible; }
+.cm-button--secondary.g-button {
+  --g-button-background-color: var(--blue-soft);
+  --g-button-background-color-hover: var(--blue-soft);
+  --g-button-text-color: var(--blue);
+  --g-button-text-color-hover: var(--blue);
+}
+.cm-button--quiet.g-button {
+  --g-button-background-color: var(--paper-selected);
+  --g-button-background-color-hover: var(--paper-selected);
+  --g-button-text-color: var(--ink);
+  --g-button-text-color-hover: var(--ink);
+  --g-button-border-width: 1px;
+  --g-button-border-color: var(--line);
+}
+.cm-button.g-button:disabled {
+  --g-button-background-color: var(--paper-selected);
+  --g-button-background-color-hover: var(--paper-selected);
+  --g-button-text-color: var(--ink-secondary);
+  --g-button-text-color-hover: var(--ink-secondary);
+  cursor: not-allowed;
+}
+.cm-button.g-button:focus-visible { outline: none; }
+.cm-button.g-button:active, .cm-button.g-button:active::after { transform: none; }
+.cm-button.g-button:not(:disabled):active::before { filter: brightness(.9); }
+@media (hover: hover) { .cm-button.g-button:not(:disabled):hover::before { filter: brightness(.95); } }
+.cm-select { min-width: 0; }
+.cm-select .g-select-control {
+  height: auto;
+  min-height: var(--control-height);
+  padding: 0 12px;
+  background: var(--paper);
+  border-radius: var(--control-radius);
+  transform: none;
+  transition: none;
+}
+.cm-select .g-select-control__button {
+  min-height: var(--control-height);
+  height: auto;
+  padding: 11px 0;
+  font: inherit;
+  font-size: var(--text-value);
+  line-height: 24px;
+  border-radius: var(--control-radius);
+  outline: none;
+}
+.cm-select .g-select-control__button::after { transform: none; }
+.cm-select .g-select-control__button:focus-visible::before { outline: 3px solid var(--focus); outline-offset: 3px; }
+.cm-select .g-select-control__option-text, .cm-select .g-select-control__placeholder {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+  padding-inline-end: 12px;
+}
+.cm-select .g-select-control__button:hover::before { background: transparent; }
+.cm-select .g-select-control_disabled { background: var(--paper-muted); }
+.cm-select .g-select-control__button_disabled::before { background: transparent; }
+.cm-select .g-select-control:not(.g-select-control_disabled):active { transform: none; }
+.cm-select-popup.g-popup {
+  --g-popup-border-radius: var(--panel-radius);
+  --g-popup-background-color: var(--paper);
+  max-width: calc(100vw - 24px);
+  max-height: min(360px, calc(100dvh - 24px));
+  color: var(--ink);
+  font: inherit;
+}
+/* Gravity keeps the closing wrapper mounted for 100ms; it must not swallow the next action. */
+[data-floating-ui-status='close']:has(> .cm-select-popup) {
+  pointer-events: none !important; /* Override Gravity's inline auto on this wrapper only. */
+}
+.cm-select-popup .g-popup__content { border: 1px solid var(--line); border-radius: var(--panel-radius); }
+.cm-select-popup .g-select-list { margin: 4px; }
+.cm-select-popup .g-list__item {
+  min-height: var(--control-height);
+  height: auto !important; /* Bounded non-virtualized choices wrap instead of hiding text. */
+  border-radius: var(--control-radius);
+  font-size: var(--text-value);
+  line-height: 24px;
+}
+.cm-select-popup .g-select-list__option { padding: 12px; }
+.cm-select-popup .g-select-list_size_xl .g-select-list__option .g-select-list__option-default-label {
+  height: auto;
+  line-height: 24px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.cm-select-popup .g-list__item_active { outline: 2px solid var(--focus); outline-offset: -2px; }
+@media (prefers-reduced-motion: reduce) {
+  .cm-button.g-button, .cm-button.g-button::before, .cm-select .g-select-control__button { transition: none; }
+  .cm-select-popup.g-popup { animation: none; transition: none; }
+}

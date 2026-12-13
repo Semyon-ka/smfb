@@ -1,0 +1,29 @@
+.receipt-page { max-width: 960px; min-width: 0; }
+.receipt-page h2:focus { outline: none; }
+.receipt-page h3 { font-size: var(--text-value); font-weight: 500; margin: 20px 0 12px; }
+.receipt-page form, .receipt-page fieldset { display: grid; gap: 16px; }
+.receipt-page fieldset { min-width: 0; border: 0; border-bottom: 1px solid var(--line); padding: 0 0 20px; margin: 0; }
+.receipt-page legend { font-size: var(--text-value); font-weight: 500; padding: 20px 0 12px; }
+.receipt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; align-items: start; }
+.receipt-field { display: grid; gap: 8px; min-width: 0; }
+.receipt-field > label, .receipt-lookup > label { font-size: var(--text-body); font-weight: 500; }
+.receipt-page .receipt-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: start; }
+.receipt-page .receipt-actions > .cm-button { max-width: 100%; }
+.receipt-page :is(p, dd, dt, .g-button__text, .receipt-error) { overflow-wrap: anywhere; }
+.receipt-page .receipt-lookup { max-width: 640px; padding-top: 20px; }
+.receipt-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; margin: 16px 0; }
+.receipt-facts > div { min-width: 0; }
+.receipt-facts dt { color: var(--ink-secondary); font-size: var(--text-body); }
+.receipt-facts dd { margin: 4px 0 0; font-size: var(--text-value); font-variant-numeric: tabular-nums; }
+.receipt-errors { padding: 12px 16px; background: var(--paper-muted); border-left: 3px solid var(--danger); }
+.receipt-error { color: var(--danger); font-size: var(--text-body); }
+.receipt-history { list-style: none; padding: 0; }
+.receipt-history > li { border-top: 1px solid var(--line); padding: 16px 0; }
+@media (max-width: 767px) {
+  .receipt-grid, .receipt-facts { grid-template-columns: minmax(0, 1fr); }
+  .receipt-page .receipt-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+}
+.receipt-photos { margin-top: var(--section-space); padding-top: var(--section-space); border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.receipt-photos figure { margin: 16px 0; }
+.receipt-photos img { display: block; max-width: 100%; height: auto; max-height: 70vh; object-fit: contain; }
+.receipt-photos figcaption { font-size: var(--text-body); color: var(--ink-secondary); }

@@ -1,0 +1,23 @@
+.bouquet-workspace { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr); gap: var(--section-space); align-items: start; }
+.bouquet-panel { min-width: 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--panel-radius); padding: var(--section-space); overflow-wrap: anywhere; }
+.bouquet-panel :is(h2,h3,p) { margin: 0; }
+.bouquet-panel h2, .bouquet-panel h3 { font-size: var(--text-title); }
+.bouquet-panel > :not(:first-child), .bouquet-form > :not(:first-child) { margin-top: 12px; }
+.bouquet-list { list-style: none; margin: 0; padding: 0; }
+.bouquet-list li, .bouquet-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.bouquet-list li { border-top: 1px solid var(--line); padding: 8px 0; }
+.bouquet-list li:last-child { border-bottom: 1px solid var(--line); }
+.bouquet-list span, .bouquet-title strong { font-variant-numeric: tabular-nums; }
+.bouquet-dialog { width: min(640px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: var(--section-space); border: 1px solid var(--line); border-radius: var(--panel-radius); background: var(--paper); color: var(--ink); overflow: auto; }
+.bouquet-dialog::backdrop { background: color-mix(in srgb, var(--ink) 40%, transparent); }
+.bouquet-dialog h3:focus, .bouquet-title h2:focus { outline: none; }
+.bouquet-form .bouquet-check { display: flex; align-items: center; gap: 8px; }
+.bouquet-check input { width: auto; min-height: 24px; }
+.bouquet-form label, .bouquet-reason { display: grid; gap: 4px; }
+.bouquet-form fieldset { min-inline-size: 0; border: 1px solid var(--line); border-radius: var(--control-radius); margin-inline: 0; padding: 12px; }
+.bouquet-form fieldset > :not(:first-child) { margin-top: 8px; }
+.bouquet-form fieldset input { max-width: 10rem; }
+.bouquet-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.bouquet-message { grid-column: 1 / -1; margin: 0; }
+.bouquet-message[role='alert'] { color: var(--danger); }
+@media (max-width: 860px) { .bouquet-workspace { grid-template-columns: minmax(0, 1fr); } }
